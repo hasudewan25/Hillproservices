@@ -11,61 +11,27 @@
     <!-- Google Fonts: Hind Siliguri for clean Bengali typography -->
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-   <script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-  import { getFirestore, collection, addDoc, getDocs, doc, updateDoc, deleteDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-
-  const firebaseConfig = {
-    apiKey: "AIzaSyB2ju5kT702zpRegGr32VDyTUeuJIHLw_Q",
-    authDomain: "hill-pro-services.firebaseapp.com",
-    projectId: "hill-pro-services",
-    storageBucket: "hill-pro-services.firebasestorage.app",
-    messagingSenderId: "713487537377",
-    appId: "1:713487537377:web:25f9ec2c25e7227bfd93a0",
-    measurementId: "G-Q02EHJ4JVB"
-  };
-
-  const app = initializeApp(firebaseConfig);
-  const db = getFirestore(app);
-
-  // নতুন পণ্য Firestore-এ সেভ করার ফাংশন
-  window.saveProductToDB = async function(productData) {
-    try {
-      const docRef = await addDoc(collection(db, "products"), {
-        ...productData,
-        createdAt: new Date().toISOString()
-      });
-      return docRef.id;
-    } catch (error) {
-      console.error("Error adding product:", error);
-      alert("ডেটাবেসে পণ্য সেভ করতে সমস্যা হয়েছে!");
-    }
-  };
-
-  // নতুন অর্ডার Firestore-এ সেভ করার ফাংশন
-  window.saveOrderToDB = async function(orderData) {
-    try {
-      const docRef = await addDoc(collection(db, "orders"), {
-        ...orderData,
-        status: "Pending",
-        createdAt: new Date().toISOString()
-      });
-      return docRef.id;
-    } catch (error) {
-      console.error("Error adding order:", error);
-      alert("অর্ডার সেভ করতে সমস্যা হয়েছে!");
-    }
-  };
-
-  // রিয়েল-টাইমে পণ্য লোড করার ফাংশন
-  window.listenProductsFromDB = function(callback) {
-    onSnapshot(collection(db, "products"), (snapshot) => {
-      const items = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
-      callback(items);
-    });
-  };
-</script>
-
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        daraz: {
+                            orange: '#f85606',
+                            darkOrange: '#d04200',
+                            lightOrange: '#fff1eb',
+                            bg: '#f5f5f5',
+                            text: '#212121',
+                            muted: '#757575'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
     <style>
         body {
             background-color: #f5f5f5;
