@@ -108,7 +108,7 @@
             <!-- Search Bar -->
             <div class="flex-1 max-w-2xl">
                 <form onsubmit="handleSearch(event)" class="relative flex items-center w-full">
-                    <input type="text" id="search-input" oninput="filterProducts()" placeholder="দারাজে পণ্য খুঁজুন (যেমন: স্মার্টফোন, ঘড়ি, পাঞ্জাবি)..." 
+                    <input type="text" id="search-input" oninput="filterProducts()" placeholder="দারাজে পণ্য খুঁজুন (যেমন: আনারস, বাঁশের ঝুড়ি, পাহাড়ি মধু)..." 
                         class="w-full py-2 sm:py-2.5 pl-4 pr-12 rounded-lg bg-white text-gray-800 text-sm sm:text-base focus:outline-none shadow-inner">
                     <button type="submit" class="absolute right-0 top-0 bottom-0 px-4 bg-[#ffe1d2] hover:bg-[#ffd0b8] text-daraz-orange rounded-r-lg transition flex items-center justify-center">
                         <i class="fa-solid fa-magnifying-glass text-base sm:text-lg"></i>
@@ -166,9 +166,9 @@
                     <!-- Slide 1 -->
                     <div class="banner-slide absolute inset-0 transition-opacity duration-700 opacity-100 flex items-center bg-gradient-to-r from-[#f85606] via-[#ff7b39] to-[#ffb088] px-6 sm:px-12">
                         <div class="max-w-md text-white space-y-2 sm:space-y-4 z-10">
-                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">মেগা ক্যাম্পেইন ২০২৬</span>
-                            <h1 class="text-2xl sm:text-4xl font-bold leading-tight">দারাজ ১২.১২ গ্র্যান্ড সেল শুরু!</h1>
-                            <p class="text-xs sm:text-base text-orange-50">সকল ইলেকট্রনিক্স ও ফ্যাশন পণ্যে পাচ্ছেন সর্বোচ্চ ৭০% পর্যন্ত বিশাল ছাড় ও ফ্রি ডেলিভারি।</p>
+                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">পাহাড়ি পণ্য মেলা</span>
+                            <h1 class="text-2xl sm:text-4xl font-bold leading-tight">পাহাড়ের খাঁটি পণ্য, আপনার দরজায়</h1>
+                            <p class="text-xs sm:text-base text-orange-50">ফলমূল, মসলা, বাঁশ-বেতের জিনিস, ঐতিহ্যবাহী পোশাক ও হস্তশিল্প — সবই এক জায়গায়।</p>
                             <button onclick="scrollToProducts()" class="bg-white text-daraz-orange font-bold px-5 py-2 sm:py-2.5 rounded-lg shadow hover:bg-gray-100 transition text-sm sm:text-base">
                                 এখনই কিনুন <i class="fa-solid fa-arrow-right ml-1"></i>
                             </button>
@@ -179,27 +179,25 @@
                     <!-- Slide 2 -->
                     <div class="banner-slide absolute inset-0 transition-opacity duration-700 opacity-0 pointer-events-none flex items-center bg-gradient-to-r from-indigo-900 via-purple-800 to-pink-700 px-6 sm:px-12">
                         <div class="max-w-md text-white space-y-2 sm:space-y-4 z-10">
-                            <span class="bg-pink-500 text-white text-xs font-semibold px-3 py-1 rounded-full">স্মার্ট গ্যাজেট মেলা</span>
-                            <h2 class="text-2xl sm:text-4xl font-bold leading-tight">সেরা স্মার্টফোন ও এক্সেসরিজ</h2>
-                            <p class="text-xs sm:text-base text-purple-100">০% ইএমআই সুবিধা এবং অফিশিয়াল ওয়ারেন্টি সহ পছন্দের গ্যাজেট অর্ডার করুন।</p>
-                            <button onclick="selectCategory('ইলেকট্রনিক্স')" class="bg-daraz-orange text-white font-bold px-5 py-2 sm:py-2.5 rounded-lg shadow hover:bg-daraz-darkOrange transition text-sm sm:text-base">
-                                গ্যাজেট দেখুন
+                            <span class="bg-pink-500 text-white text-xs font-semibold px-3 py-1 rounded-full">মৌসুমি ফল ও মসলা</span>
+                            <h2 class="text-2xl sm:text-4xl font-bold leading-tight">পাহাড়ি ফলমূল ও মসলা</h2>
+                            <p class="text-xs sm:text-base text-purple-100">আনারস, কমলা, আদা, হলুদসহ পাহাড়ের ফসল দেখুন।</p>
+                            <button onclick="selectCategory('পাহাড়ি ফলমূল')" class="bg-daraz-orange text-white font-bold px-5 py-2 sm:py-2.5 rounded-lg shadow hover:bg-daraz-darkOrange transition text-sm sm:text-base">
+                                ফলমূল দেখুন
                             </button>
                         </div>
-                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80" alt="Smartphones" class="hidden sm:block absolute right-8 bottom-4 h-[80%] object-cover rounded-xl shadow-2xl">
                     </div>
 
                     <!-- Slide 3 -->
                     <div class="banner-slide absolute inset-0 transition-opacity duration-700 opacity-0 pointer-events-none flex items-center bg-gradient-to-r from-emerald-800 via-teal-700 to-cyan-700 px-6 sm:px-12">
                         <div class="max-w-md text-white space-y-2 sm:space-y-4 z-10">
-                            <span class="bg-emerald-400 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full">নতুন কালেকশন</span>
-                            <h2 class="text-2xl sm:text-4xl font-bold leading-tight">স্টাইলিশ ফ্যাশন ও লাইফস্টাইল</h2>
-                            <p class="text-xs sm:text-base text-teal-100">ছেলে ও মেয়েদের এক্সক্লুসিভ পোশাক, ঘড়ি এবং জুতার বিশাল সমাহার।</p>
-                            <button onclick="selectCategory('ফ্যাশন')" class="bg-white text-teal-900 font-bold px-5 py-2 sm:py-2.5 rounded-lg shadow hover:bg-gray-100 transition text-sm sm:text-base">
+                            <span class="bg-emerald-400 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full">ঐতিহ্য ও হস্তশিল্প</span>
+                            <h2 class="text-2xl sm:text-4xl font-bold leading-tight">ঐতিহ্যবাহী পোশাক ও হস্তশিল্প</h2>
+                            <p class="text-xs sm:text-base text-teal-100">হাতে বোনা কাপড়, বাঁশ-বেতের সামগ্রী ও পুঁতির গয়নার সমাহার।</p>
+                            <button onclick="selectCategory('পোশাক ও বস্ত্র')" class="bg-white text-teal-900 font-bold px-5 py-2 sm:py-2.5 rounded-lg shadow hover:bg-gray-100 transition text-sm sm:text-base">
                                 কালেকশন দেখুন
                             </button>
                         </div>
-                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Fashion" class="hidden sm:block absolute right-8 bottom-4 h-[80%] object-cover rounded-xl shadow-2xl">
                     </div>
                 </div>
 
@@ -254,8 +252,8 @@
                     <i class="fa-solid fa-award text-base"></i>
                 </div>
                 <div>
-                    <p class="font-bold text-gray-800">অরিজিনাল পণ্য</p>
-                    <p class="text-gray-500 text-xs">দারাজ মল ভেরিফাইড ব্র্যান্ড</p>
+                    <p class="font-bold text-gray-800">স্থানীয় পণ্য</p>
+                    <p class="text-gray-500 text-xs">পাহাড়ি অঞ্চলের পণ্য</p>
                 </div>
             </div>
         </section>
@@ -300,7 +298,7 @@
                 <h2 class="text-lg sm:text-xl font-bold text-gray-800">ক্যাটাগরি অনুযায়ী কেনাকাটা</h2>
                 <button onclick="resetFilters()" class="text-xs sm:text-sm text-daraz-orange font-semibold hover:underline">সব ক্যাটাগরি</button>
             </div>
-            <div id="category-cards" class="grid grid-cols-4 sm:grid-cols-4 md:grid-cols-8 gap-2 sm:gap-3">
+            <div id="category-cards" class="grid grid-cols-3 sm:grid-cols-5 gap-2 sm:gap-3">
                 <!-- Populated via JS -->
             </div>
         </section>
@@ -602,27 +600,29 @@
                             <div>
                                 <label class="block text-xs font-semibold text-gray-700 mb-1">ক্যাটাগরি *</label>
                                 <select id="admin-prod-category" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
-                                    <option value="ইলেকট্রনিক্স">ইলেকট্রনিক্স</option>
-                                    <option value="ফ্যাশন">ফ্যাশন</option>
-                                    <option value="ঘড়ি ও এক্সেসরিজ">ঘড়ি ও এক্সেসরিজ</option>
-                                    <option value="হোম ও লিভিং">হোম ও লিভিং</option>
-                                    <option value="বিউটি ও হেলথ">বিউটি ও হেলথ</option>
-                                    <option value="স্পোর্টস">স্পোর্টস</option>
-                                    <option value="গ্রোসারি">গ্রোসারি</option>
-                                    <option value="বেবি ও টয়েজ">বেবি ও টয়েজ</option>
+                                    <option value="কৃষিপণ্য ও মসলা">কৃষিপণ্য ও মসলা</option>
+                                    <option value="পাহাড়ি ফলমূল">পাহাড়ি ফলমূল</option>
+                                    <option value="প্রক্রিয়াজাত খাবার">প্রক্রিয়াজাত খাবার</option>
+                                    <option value="পোশাক ও বস্ত্র">পোশাক ও বস্ত্র</option>
+                                    <option value="বাঁশ ও বেতের পণ্য">বাঁশ ও বেতের পণ্য</option>
+                                    <option value="হস্তশিল্প ও গয়না">হস্তশিল্প ও গয়না</option>
+                                    <option value="প্রাকৃতিক পরিচর্যা পণ্য">প্রাকৃতিক পরিচর্যা পণ্য</option>
+                                    <option value="মাছ ও প্রাণিজ পণ্য">মাছ ও প্রাণিজ পণ্য</option>
+                                    <option value="কৃষি ও বাগানজাত বিশেষ পণ্য">কৃষি ও বাগানজাত বিশেষ পণ্য</option>
+                                    <option value="ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট">ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট</option>
                                 </select>
                             </div>
                             <div>
-                                <label class="block text-xs font-semibold text-gray-700 mb-1">বিক্রয় মূল্য (৳) *</label>
-                                <input type="number" id="admin-prod-price" required min="1" placeholder="1250" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">বিক্রয় মূল্য (৳) (ফাঁকা = দাম জানতে যোগাযোগ)</label>
+                                <input type="number" id="admin-prod-price" min="1" placeholder="1250" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
                             </div>
                             <div>
-                                <label class="block text-xs font-semibold text-gray-700 mb-1">পূর্বের মূল্য (৳) *</label>
-                                <input type="number" id="admin-prod-original" required min="1" placeholder="1800" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">পূর্বের মূল্য (৳)</label>
+                                <input type="number" id="admin-prod-original" min="1" placeholder="1800" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
                             </div>
                             <div>
                                 <label class="block text-xs font-semibold text-gray-700 mb-1">স্টক পরিমাণ *</label>
-                                <input type="number" id="admin-prod-stock" required min="1" value="25" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
+                                <input type="number" id="admin-prod-stock" min="0" value="25" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
                             </div>
                             <div class="flex items-center pt-5">
                                 <label class="flex items-center gap-2 cursor-pointer text-sm font-medium text-gray-700">
@@ -633,8 +633,8 @@
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <div>
-                                <label class="block text-xs font-semibold text-gray-700 mb-1">পণ্যের ছবির লিংক (URL) *</label>
-                                <input type="url" id="admin-prod-image" required placeholder="https://images.unsplash.com/..." class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
+                                <label class="block text-xs font-semibold text-gray-700 mb-1">পণ্যের ছবির লিংক (URL)</label>
+                                <input type="url" id="admin-prod-image" placeholder="https://images.unsplash.com/..." class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm bg-white">
                             </div>
                             <div>
                                 <label class="block text-xs font-semibold text-gray-700 mb-1">সংক্ষিপ্ত বিবরণ</label>
@@ -725,7 +725,7 @@
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
         import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, setDoc, getDoc, addDoc, updateDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { getFirestore, doc, setDoc, getDoc, addDoc, updateDoc, deleteDoc, onSnapshot, collection, writeBatch } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
         // Firebase Configuration & Initialization
         const appId = typeof __app_id !== 'undefined' ? __app_id : 'daraz-bangla-ecommerce';
@@ -750,149 +750,220 @@
 
         // Categories Configuration
         const categories = [
-            { name: 'ইলেকট্রনিক্স', icon: 'fa-mobile-screen', color: 'text-blue-600 bg-blue-50' },
-            { name: 'ফ্যাশন', icon: 'fa-shirt', color: 'text-pink-600 bg-pink-50' },
-            { name: 'ঘড়ি ও এক্সেসরিজ', icon: 'fa-clock', color: 'text-amber-600 bg-amber-50' },
-            { name: 'হোম ও লিভিং', icon: 'fa-couch', color: 'text-emerald-600 bg-emerald-50' },
-            { name: 'বিউটি ও হেলথ', icon: 'fa-spray-can-sparkles', color: 'text-purple-600 bg-purple-50' },
-            { name: 'স্পোর্টস', icon: 'fa-futbol', color: 'text-green-600 bg-green-50' },
-            { name: 'গ্রোসারি', icon: 'fa-basket-shopping', color: 'text-orange-600 bg-orange-50' },
-            { name: 'বেবি ও টয়েজ', icon: 'fa-baby-carriage', color: 'text-cyan-600 bg-cyan-50' }
+          { name: "কৃষিপণ্য ও মসলা", icon: 'fa-pepper-hot', color: 'text-orange-600 bg-orange-50' },
+          { name: "পাহাড়ি ফলমূল", icon: 'fa-apple-whole', color: 'text-green-600 bg-green-50' },
+          { name: "প্রক্রিয়াজাত খাবার", icon: 'fa-jar', color: 'text-amber-600 bg-amber-50' },
+          { name: "পোশাক ও বস্ত্র", icon: 'fa-shirt', color: 'text-pink-600 bg-pink-50' },
+          { name: "বাঁশ ও বেতের পণ্য", icon: 'fa-basket-shopping', color: 'text-yellow-700 bg-yellow-50' },
+          { name: "হস্তশিল্প ও গয়না", icon: 'fa-gem', color: 'text-purple-600 bg-purple-50' },
+          { name: "প্রাকৃতিক পরিচর্যা পণ্য", icon: 'fa-spa', color: 'text-emerald-600 bg-emerald-50' },
+          { name: "মাছ ও প্রাণিজ পণ্য", icon: 'fa-fish', color: 'text-blue-600 bg-blue-50' },
+          { name: "কৃষি ও বাগানজাত বিশেষ পণ্য", icon: 'fa-seedling', color: 'text-lime-700 bg-lime-50' },
+          { name: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", icon: 'fa-bowl-food', color: 'text-red-600 bg-red-50' },
         ];
 
-        // Realistic Initial Bangladeshi E-Commerce Products for Seeding
+        // Product catalog (price / stock / image are blank in the source sheet, so they start as "price TBD")
         const initialProductsSeed = [
-            {
-                name: "স্যামসাং গ্যালাক্সি A55 5G (8GB/128GB) - অফিশিয়াল ওয়ারেন্টি",
-                category: "ইলেকট্রনিক্স",
-                price: 44999,
-                originalPrice: 52000,
-                stock: 15,
-                sold: 42,
-                rating: 4.9,
-                reviewsCount: 128,
-                isFlashSale: true,
-                image: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=500&q=80",
-                description: "সুপার অ্যামোলেড ১২০Hz ডিসপ্লে, ৫০ মেগাপিক্সেল ট্রিপল ক্যামেরা এবং ৫০০০mAh শক্তিশালী ব্যাটারি।"
-            },
-            {
-                name: "প্রিমিয়াম কটন এমব্রয়ডারি পাঞ্জাবি - ঈদ স্পেশাল কালেকশন",
-                category: "ফ্যাশন",
-                price: 1450,
-                originalPrice: 2200,
-                stock: 40,
-                sold: 85,
-                rating: 4.7,
-                reviewsCount: 94,
-                isFlashSale: true,
-                image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=500&q=80",
-                description: "১০০% খাঁটি সুতি কাপড়ে তৈরি আরামদায়ক এবং আকর্ষণীয় ডিজাইনের পাঞ্জাবি।"
-            },
-            {
-                name: "Mibro Watch Lite 3 Pro অ্যামোলেড কলিং স্মার্টওয়াচ",
-                category: "ঘড়ি ও এক্সেসরিজ",
-                price: 3890,
-                originalPrice: 5200,
-                stock: 22,
-                sold: 67,
-                rating: 4.8,
-                reviewsCount: 210,
-                isFlashSale: true,
-                image: "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=500&q=80",
-                description: "ব্লুটুথ কলিং, ওয়াটারপ্রুফ রেটিং এবং ১০ দিনের ব্যাটারি ব্যাকআপ সুবিধা।"
-            },
-            {
-                name: "জেবিএল (JBL) Tune 510BT ওয়্যারলেস অন-ইয়ার হেডফোন",
-                category: "ইলেকট্রনিক্স",
-                price: 4250,
-                originalPrice: 5500,
-                stock: 18,
-                sold: 53,
-                rating: 4.8,
-                reviewsCount: 76,
-                isFlashSale: true,
-                image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80",
-                description: "পিওর বেস সাউন্ড এবং এক চার্জে ৪০ ঘণ্টা পর্যন্ত মিউজিক প্লেব্যাক সুবিধা।"
-            },
-            {
-                name: "মেয়েদের এক্সক্লুসিভ জামদানি প্রিন্ট থ্রি-পিস সেট",
-                category: "ফ্যাশন",
-                price: 1690,
-                originalPrice: 2500,
-                stock: 30,
-                sold: 61,
-                rating: 4.6,
-                reviewsCount: 83,
-                isFlashSale: true,
-                image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80",
-                description: "উন্নত মানের সফট কটন ওড়না ও সালোয়ার সহ আধুনিক ডিজাইনের থ্রি-পিস।"
-            },
-            {
-                name: "মিনি পোর্টেবল রিচার্জেবল ডেস্ক ফ্যান - হাই স্পিড",
-                category: "হোম ও লিভিং",
-                price: 650,
-                originalPrice: 990,
-                stock: 60,
-                sold: 140,
-                rating: 4.5,
-                reviewsCount: 312,
-                isFlashSale: true,
-                image: "https://images.unsplash.com/photo-1565151443833-29bf2ba5dd8d?auto=format&fit=crop&w=500&q=80",
-                description: "লোডশেডিংয়ের সময় ৩-৫ ঘণ্টা ব্যাকআপ এবং ৩টি স্পিড মোড।"
-            },
-            {
-                name: "প্রিমিয়াম লেদার ক্রসবডি ব্যাগ - ছেলেদের জন্য",
-                category: "ফ্যাশন",
-                price: 1150,
-                originalPrice: 1750,
-                stock: 25,
-                sold: 34,
-                rating: 4.7,
-                reviewsCount: 45,
-                isFlashSale: false,
-                image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=500&q=80",
-                description: "ওয়াটার-রেজিস্ট্যান্ট পিউ লেদার দিয়ে তৈরি স্টাইলিশ এবং টেকসই ব্যাগ।"
-            },
-            {
-                name: "খাঁটি সুন্দরবনের মধু (৫০০ গ্রাম) - ১০০% প্রাকৃতিক",
-                category: "গ্রোসারি",
-                price: 580,
-                originalPrice: 750,
-                stock: 50,
-                sold: 190,
-                rating: 4.9,
-                reviewsCount: 420,
-                isFlashSale: false,
-                image: "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=500&q=80",
-                description: "কোনো প্রকার কৃত্রিম চিনি বা প্রিজারভেটিভ মুক্ত খাঁটি প্রাকৃতিক মধু।"
-            },
-            {
-                name: "নন-স্টিক গ্রানাইট ফ্রাইং প্যান (২৬ সেমি) ঢাকনাসহ",
-                category: "হোম ও লিভিং",
-                price: 1390,
-                originalPrice: 1950,
-                stock: 20,
-                sold: 48,
-                rating: 4.6,
-                reviewsCount: 67,
-                isFlashSale: false,
-                image: "https://images.unsplash.com/photo-1584990347449-a2d4c2c044c9?auto=format&fit=crop&w=500&q=80",
-                description: "কম তেলে স্বাস্থ্যকর রান্নার জন্য ইন্ডাকশন ও গ্যাস চুলা উপযোগী ফ্রাই প্যান।"
-            },
-            {
-                name: "স্পোর্টস রানিং স্নিকার্স জুতা - আল্ট্রা লাইটওয়েট",
-                category: "স্পোর্টস",
-                price: 1590,
-                originalPrice: 2400,
-                stock: 35,
-                sold: 72,
-                rating: 4.7,
-                reviewsCount: 115,
-                isFlashSale: false,
-                image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80",
-                description: "দৌড়ানো এবং প্রতিদিনের ব্যবহারের জন্য অত্যন্ত আরামদায়ক ও বাতাস চলাচল উপযোগী জুতা।"
-            }
+          { name: "আদা", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "001__.jpg", description: '' },
+          { name: "হলুদ", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "002__.jpg", description: '' },
+          { name: "মরিচ", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "003__.jpg", description: '' },
+          { name: "সাদা মরিচ", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "004__.jpg", description: '' },
+          { name: "রসুন", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "005__.jpg", description: '' },
+          { name: "পেঁয়াজ", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "006__.jpg", description: '' },
+          { name: "তিল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "007__.jpg", description: '' },
+          { name: "ভুট্টা", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "008__.jpg", description: '' },
+          { name: "পাহাড়ি চাল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "009__.jpg", description: '' },
+          { name: "কালো বিননি চাল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "010__.jpg", description: '' },
+          { name: "সাদা বিননি চাল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "011__.jpg", description: '' },
+          { name: "লাল বিননি চাল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "012__.jpg", description: '' },
+          { name: "জুমের চাল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "013__.jpg", description: '' },
+          { name: "মিলেট/স্থানীয় দানাশস্য", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "014__.jpg", description: '' },
+          { name: "কচু", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "015__.jpg", description: '' },
+          { name: "ওল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "016__.jpg", description: '' },
+          { name: "মিষ্টি আলু", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "017__.jpg", description: '' },
+          { name: "অন্যান্য পাহাড়ি কন্দ", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "018__.jpg", description: '' },
+          { name: "জুমের শাকসবজি", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "019__.jpg", description: '' },
+          { name: "বাঁশকোরল", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "020__.jpg", description: '' },
+          { name: "স্থানীয় মাশরুম", category: "কৃষিপণ্য ও মসলা", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "021__.jpg", description: '' },
+          { name: "আনারস", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "022__.jpg", description: '' },
+          { name: "কলা", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "023__.jpg", description: '' },
+          { name: "পেঁপে", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "024__.jpg", description: '' },
+          { name: "কাঁঠাল", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "025__.jpg", description: '' },
+          { name: "আম", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "026__.jpg", description: '' },
+          { name: "লিচু", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "027__.jpg", description: '' },
+          { name: "কমলা", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "028__.jpg", description: '' },
+          { name: "মাল্টা", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "029__.jpg", description: '' },
+          { name: "জাম্বুরা", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "030__.jpg", description: '' },
+          { name: "লেবু", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "031__.jpg", description: '' },
+          { name: "পেয়ারা", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "032__.jpg", description: '' },
+          { name: "বরই", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "033__.jpg", description: '' },
+          { name: "আমড়া", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "034__.jpg", description: '' },
+          { name: "জলপাই", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "035__.jpg", description: '' },
+          { name: "চালতা", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "036__.jpg", description: '' },
+          { name: "আমলকি", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "037__.jpg", description: '' },
+          { name: "বেল", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "038__.jpg", description: '' },
+          { name: "কামরাঙা", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "039__.jpg", description: '' },
+          { name: "ডালিম", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "040__.jpg", description: '' },
+          { name: "ড্রাগন ফল", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "041__.jpg", description: '' },
+          { name: "রাম্বুটান", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "042__.jpg", description: '' },
+          { name: "রসকো/রক্তফল", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "043__.jpg", description: '' },
+          { name: "টকফল", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "044__.jpg", description: '' },
+          { name: "নারকেল", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "045__.jpg", description: '' },
+          { name: "সুপারি", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "046__.jpg", description: '' },
+          { name: "কাজুবাদাম", category: "পাহাড়ি ফলমূল", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "047__.jpg", description: '' },
+          { name: "শুকনা আম", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "048__.jpg", description: '' },
+          { name: "শুকনা আনারস", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "049__.jpg", description: '' },
+          { name: "শুকনা কলা", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "050__.jpg", description: '' },
+          { name: "শুকনা পেঁপে", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "051__.jpg", description: '' },
+          { name: "শুকনা কাঁঠাল", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "052__.jpg", description: '' },
+          { name: "শুকনা বাঁশকোরল", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "053__.jpg", description: '' },
+          { name: "আচার", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "054__.jpg", description: '' },
+          { name: "পাহাড়ি মধু", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "055__.jpg", description: '' },
+          { name: "ঘি", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "056__.jpg", description: '' },
+          { name: "নারকেল তেল", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "057__.jpg", description: '' },
+          { name: "সরিষার তেল", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "058__.jpg", description: '' },
+          { name: "মসলা গুঁড়া", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "059__.jpg", description: '' },
+          { name: "মসলা মিশ্রণ", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "060__.jpg", description: '' },
+          { name: "খই", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "061__.jpg", description: '' },
+          { name: "মুড়ি", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "062__.jpg", description: '' },
+          { name: "চিড়া", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "063__.jpg", description: '' },
+          { name: "চালের গুঁড়া", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "064__.jpg", description: '' },
+          { name: "বিন্নি চালের পিঠা", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "065__.jpg", description: '' },
+          { name: "তিলের নাড়ু/মিষ্টি", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "066__.jpg", description: '' },
+          { name: "গুড়", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "067__.jpg", description: '' },
+          { name: "ফলের জ্যাম", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "068__.jpg", description: '' },
+          { name: "ফলের জেলি", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "069__.jpg", description: '' },
+          { name: "ফলের জুস", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "070__.jpg", description: '' },
+          { name: "ফলের ক্যান্ডি", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "071__.jpg", description: '' },
+          { name: "নাপ্পি", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "072__.jpg", description: '' },
+          { name: "সিদল", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "073__.jpg", description: '' },
+          { name: "শুঁটকি মাছ", category: "প্রক্রিয়াজাত খাবার", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "074__.jpg", description: '' },
+          { name: "চাকমা পিনন-হাদি", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "075__.jpg", description: '' },
+          { name: "মারমা থামি", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "076__.jpg", description: '' },
+          { name: "ত্রিপুরা ঐতিহ্যবাহী পোশাক", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "077__.jpg", description: '' },
+          { name: "তঞ্চঙ্গ্যা ঐতিহ্যবাহী পোশাক", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "078__.jpg", description: '' },
+          { name: "বম ঐতিহ্যবাহী পোশাক", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "079__.jpg", description: '' },
+          { name: "খুমি ঐতিহ্যবাহী পোশাক", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "080__.jpg", description: '' },
+          { name: "পাহাড়ি শাল", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "081__.jpg", description: '' },
+          { name: "গামছা", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "082__.jpg", description: '' },
+          { name: "তোয়ালে", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "083__.jpg", description: '' },
+          { name: "লুঙ্গি", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "084__.jpg", description: '' },
+          { name: "বার্মিজ লুঙ্গি", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "085__.jpg", description: '' },
+          { name: "হাতে বোনা শাড়ি", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "086__.jpg", description: '' },
+          { name: "থ্রি-পিস", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "087__.jpg", description: '' },
+          { name: "ওড়না", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "088__.jpg", description: '' },
+          { name: "স্কার্ফ", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "089__.jpg", description: '' },
+          { name: "কম্বল", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "090__.jpg", description: '' },
+          { name: "ব্লাউজের কাপড়", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "091__.jpg", description: '' },
+          { name: "কুশন কভার", category: "পোশাক ও বস্ত্র", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "092__.jpg", description: '' },
+          { name: "বাঁশের ঝুড়ি", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "093__.jpg", description: '' },
+          { name: "বেতের ব্যাগ", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "094__.jpg", description: '' },
+          { name: "কুলা", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "095__.jpg", description: '' },
+          { name: "ডালা", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "096__.jpg", description: '' },
+          { name: "চালুনি", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "097__.jpg", description: '' },
+          { name: "মাছ ধরার ফাঁদ/খাঁচা", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "098__.jpg", description: '' },
+          { name: "বাঁশের কাপ", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "099__.jpg", description: '' },
+          { name: "মগ", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "100__.jpg", description: '' },
+          { name: "প্লেট", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "101__.jpg", description: '' },
+          { name: "বাটি", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "102__.jpg", description: '' },
+          { name: "চামচ", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "103__.jpg", description: '' },
+          { name: "ট্রে", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "104__.jpg", description: '' },
+          { name: "পেন হোল্ডার", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "105__.jpg", description: '' },
+          { name: "ফুলদানি", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "106__.jpg", description: '' },
+          { name: "টিস্যু বক্স", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "107__.jpg", description: '' },
+          { name: "ল্যাম্পশেড", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "108__.jpg", description: '' },
+          { name: "দেয়ালসজ্জা", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "109__.jpg", description: '' },
+          { name: "ফটো ফ্রেম", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "110__.jpg", description: '' },
+          { name: "টেবিল ম্যাট", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "111__.jpg", description: '' },
+          { name: "বাঁশের পর্দা", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "112__.jpg", description: '' },
+          { name: "ঝাড়ু", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "113__.jpg", description: '' },
+          { name: "বাঁশের আসবাব", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "114__.jpg", description: '' },
+          { name: "বেতের আসবাব", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "115__.jpg", description: '' },
+          { name: "মোড়া", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "116__.jpg", description: '' },
+          { name: "চেয়ার", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "117__.jpg", description: '' },
+          { name: "টেবিল", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "118__.jpg", description: '' },
+          { name: "ঝুলন্ত ঝুড়ি", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "119__.jpg", description: '' },
+          { name: "বাঁশি", category: "বাঁশ ও বেতের পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "120__.jpg", description: '' },
+          { name: "পুঁতির নেকলেস", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "121__.jpg", description: '' },
+          { name: "পুঁতির কানের দুল", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "122__.jpg", description: '' },
+          { name: "পুঁতির ব্রেসলেট", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "123__.jpg", description: '' },
+          { name: "চুড়ি", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "124__.jpg", description: '' },
+          { name: "ঐতিহ্যবাহী অলংকার", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "125__.jpg", description: '' },
+          { name: "হাতের আংটি", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "126__.jpg", description: '' },
+          { name: "কী-রিং", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "127__.jpg", description: '' },
+          { name: "হাতে তৈরি ব্যাগ", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "128__.jpg", description: '' },
+          { name: "দেয়ালমাদুর", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "129__.jpg", description: '' },
+          { name: "হাতে বোনা রাগ", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "130__.jpg", description: '' },
+          { name: "পুতুল", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "131__.jpg", description: '' },
+          { name: "বাঁশের খেলনা", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "132__.jpg", description: '' },
+          { name: "কাঠের সাজসজ্জা", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "133__.jpg", description: '' },
+          { name: "কাঠের মুখোশ", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "134__.jpg", description: '' },
+          { name: "হস্তনির্মিত বাঁশি", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "135__.jpg", description: '' },
+          { name: "হাতে তৈরি উপহারসামগ্রী", category: "হস্তশিল্প ও গয়না", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "136__.jpg", description: '' },
+          { name: "নারকেল তেল", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "137__.jpg", description: '' },
+          { name: "হলুদ-ভিত্তিক সাবান", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "138__.jpg", description: '' },
+          { name: "মধু-ভিত্তিক সাবান", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "139__.jpg", description: '' },
+          { name: "ভেষজ সাবান", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "140__.jpg", description: '' },
+          { name: "চুলের তেল", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "141__.jpg", description: '' },
+          { name: "অ্যালোভেরা জেল", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "142__.jpg", description: '' },
+          { name: "হলুদের ফেসপ্যাক", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "143__.jpg", description: '' },
+          { name: "বডি অয়েল", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "144__.jpg", description: '' },
+          { name: "প্রাকৃতিক স্ক্রাব", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "145__.jpg", description: '' },
+          { name: "লিপ বাম", category: "প্রাকৃতিক পরিচর্যা পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "146__.jpg", description: '' },
+          { name: "কাপ্তাই হ্রদের মাছ", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "147__.jpg", description: '' },
+          { name: "শুঁটকি মাছ", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "148__.jpg", description: '' },
+          { name: "নাপ্পি", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "149__.jpg", description: '' },
+          { name: "সিদল", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "150__.jpg", description: '' },
+          { name: "মাছের পেস্ট", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "151__.jpg", description: '' },
+          { name: "দেশি মুরগি", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "152__.jpg", description: '' },
+          { name: "ডিম", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "153__.jpg", description: '' },
+          { name: "দুধ", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "154__.jpg", description: '' },
+          { name: "ঘি", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "155__.jpg", description: '' },
+          { name: "মধু", category: "মাছ ও প্রাণিজ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "156__.jpg", description: '' },
+          { name: "কাজুবাদাম", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "157__.jpg", description: '' },
+          { name: "স্থানীয় চা", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "158__.jpg", description: '' },
+          { name: "স্থানীয় কফি", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "159__.jpg", description: '' },
+          { name: "তিলের তেল", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "160__.jpg", description: '' },
+          { name: "সরিষার তেল", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "161__.jpg", description: '' },
+          { name: "নারকেল তেল", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "162__.jpg", description: '' },
+          { name: "স্থানীয় বীজ", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "163__.jpg", description: '' },
+          { name: "ফলের চারা", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "164__.jpg", description: '' },
+          { name: "অর্কিড", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "165__.jpg", description: '' },
+          { name: "শোভাবর্ধক গাছ", category: "কৃষি ও বাগানজাত বিশেষ পণ্য", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "166__.jpg", description: '' },
+          { name: "মুন্ডি", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "167__.jpg", description: '' },
+          { name: "লাকসু", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "168__.jpg", description: '' },
+          { name: "পাজন", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "169__.jpg", description: '' },
+          { name: "বাঁশকোরলের রান্নার কিট", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "170__.jpg", description: '' },
+          { name: "জুমের সবজির মিশ্রণ", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "171__.jpg", description: '' },
+          { name: "বিন্নি চালের পিঠা", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "172__.jpg", description: '' },
+          { name: "পাহাড়ি মসলা মিক্স", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "173__.jpg", description: '' },
+          { name: "পাহাড়ি স্ন্যাকস", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "174__.jpg", description: '' },
+          { name: "খই", category: "ঐতিহ্যবাহী খাবার ও রেডি-টু-ইট", price: 0, originalPrice: 0, stock: 0, sold: 0, rating: 0, reviewsCount: 0, isFlashSale: false, priceTBD: true, image: '', imageFile: "175__.jpg", description: '' },
         ];
+
+        // Catalog version flag (used to seed the products once into Firestore)
+        const CATALOG_VERSION = 'pahari-v1';
+
+        // A product has a real price only when price > 0 and it is not marked priceTBD
+        function hasPrice(p) { return !p.priceTBD && Number(p.price) > 0; }
+
+        // Discount % (only for products that have a real price and an original price)
+        function discountOf(p) {
+            if (!hasPrice(p) || !(p.originalPrice > p.price)) return 0;
+            return Math.round(((p.originalPrice - p.price) / p.originalPrice) * 100);
+        }
+
+        // Placeholder picture (no external request) used when a product has no image yet
+        function fallbackImg(name) {
+            const label = String(name || '').replace(/[<>&"']/g, '').slice(0, 22);
+            const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">' +
+                '<rect width="400" height="400" fill="#fff1eb"/>' +
+                '<text x="200" y="190" font-size="80" text-anchor="middle">🌿</text>' +
+                '<text x="200" y="270" font-family="Hind Siliguri, sans-serif" font-size="26" text-anchor="middle" fill="#d04200">' + label + '</text></svg>';
+            return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+        window.fallbackImg = fallbackImg;
+        function imgSrc(p) { return p.image || fallbackImg(p.name); }
 
         // Utility: Format BDT Currency with Bengali or English digits cleanly
         function formatBDT(amount) {
@@ -957,6 +1028,7 @@
                 }
             } catch (error) {
                 console.error("Auth error:", error);
+                loadLocalCatalog();
             }
 
             onAuthStateChanged(auth, async (user) => {
@@ -1006,12 +1078,14 @@
             // 1. Listen to Products Collection
             const productsCol = collection(db, 'artifacts', appId, 'public', 'data', 'products');
             onSnapshot(productsCol, async (snapshot) => {
-                if (snapshot.empty) {
-                    // Seed initial products if empty
+                // Seed the catalog once (if this catalog version is not in the database yet)
+                if (!snapshot.docs.some(d => d.data().catalogVersion === CATALOG_VERSION)) {
                     await seedInitialProducts();
                     return;
                 }
-                allProducts = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+                allProducts = snapshot.docs
+                    .map(doc => ({ id: doc.id, ...doc.data() }))
+                    .filter(p => categories.some(c => c.name === p.category));
                 renderFlashSale();
                 filterProducts();
                 renderAdminProducts();
@@ -1036,19 +1110,40 @@
         // Seed Initial Products into Firestore
         async function seedInitialProducts() {
             if (!currentUser) return;
-            const productsCol = collection(db, 'artifacts', appId, 'public', 'data', 'products');
-            for (const prod of initialProductsSeed) {
-                await addDoc(productsCol, {
-                    ...prod,
-                    createdAt: Date.now()
+            if (seedingNow) return;
+            seedingNow = true;
+            try {
+                const productsCol = collection(db, 'artifacts', appId, 'public', 'data', 'products');
+                const batch = writeBatch(db);
+                initialProductsSeed.forEach(prod => {
+                    batch.set(doc(productsCol), { ...prod, catalogVersion: CATALOG_VERSION, createdAt: Date.now() });
                 });
+                await batch.commit();
+            } catch (err) {
+                console.error("Seed error:", err);
+                loadLocalCatalog();
+            } finally {
+                seedingNow = false;
             }
+        }
+        let seedingNow = false;
+
+        // If Firebase is not reachable (e.g. demo config), still show the catalog from the built-in list
+        function loadLocalCatalog() {
+            if (allProducts.length > 0) return;
+            allProducts = initialProductsSeed.map((p, i) => ({ id: 'local-' + i, ...p }));
+            renderFlashSale();
+            filterProducts();
+            renderAdminProducts();
+            const ind = document.getElementById('firebase-status-indicator');
+            if (ind) ind.innerHTML = '<span class="w-2 h-2 rounded-full bg-gray-400"></span> ডেটাবেস সংযুক্ত নয় (শুধু পণ্য তালিকা দেখা যাচ্ছে)';
         }
 
         // Render Flash Sale Section
         function renderFlashSale() {
             const flashGrid = document.getElementById('flash-sale-grid');
-            const flashItems = allProducts.filter(p => p.isFlashSale).slice(0, 6);
+            const flashItems = allProducts.filter(p => p.isFlashSale && hasPrice(p)).slice(0, 6);
+            flashGrid.closest('section').classList.toggle('hidden', flashItems.length === 0);
 
             if (flashItems.length === 0) {
                 flashGrid.innerHTML = `<p class="col-span-full text-center py-6 text-gray-500 text-sm">বর্তমানে কোনো ফ্ল্যাশ সেল পণ্য নেই।</p>`;
@@ -1056,13 +1151,13 @@
             }
 
             flashGrid.innerHTML = flashItems.map(p => {
-                const discount = Math.round(((p.originalPrice - p.price) / p.originalPrice) * 100);
+                const discount = discountOf(p);
                 const soldPercent = Math.min(95, Math.round(((p.sold || 15) / ((p.sold || 15) + (p.stock || 10))) * 100));
 
                 return `
                     <div onclick="openProductModal('${p.id}')" class="bg-white rounded-xl border border-gray-100 hover:shadow-md transition cursor-pointer overflow-hidden flex flex-col group">
                         <div class="relative aspect-square bg-gray-100 overflow-hidden">
-                            <img src="${p.image}" alt="${p.name}" onerror="this.src='https://placehold.co/300x300/f85606/ffffff?text=Daraz'" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                            <img src="${imgSrc(p)}" alt="${p.name}" onerror="this.onerror=null;this.src=fallbackImg(this.alt)" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
                             ${discount > 0 ? `<span class="absolute top-2 left-2 bg-daraz-orange text-white text-[11px] font-bold px-2 py-0.5 rounded">-${discount}%</span>` : ''}
                         </div>
                         <div class="p-2.5 flex-1 flex flex-col justify-between">
@@ -1108,9 +1203,10 @@
                 return matchCat && matchSearch;
             });
 
-            if (sortBy === 'price-low') filtered.sort((a, b) => a.price - b.price);
-            else if (sortBy === 'price-high') filtered.sort((a, b) => b.price - a.price);
-            else if (sortBy === 'rating') filtered.sort((a, b) => (b.rating || 4.5) - (a.rating || 4.5));
+            const priceKey = (p, dir) => hasPrice(p) ? p.price * dir : Infinity;
+            if (sortBy === 'price-low') filtered.sort((a, b) => priceKey(a, 1) - priceKey(b, 1));
+            else if (sortBy === 'price-high') filtered.sort((a, b) => priceKey(a, -1) - priceKey(b, -1));
+            else if (sortBy === 'rating') filtered.sort((a, b) => (b.rating || 0) - (a.rating || 0));
 
             if (filtered.length === 0) {
                 grid.innerHTML = `
@@ -1124,11 +1220,11 @@
             }
 
             grid.innerHTML = filtered.map(p => {
-                const discount = Math.round(((p.originalPrice - p.price) / p.originalPrice) * 100);
+                const discount = discountOf(p);
                 return `
                     <div class="bg-white rounded-xl shadow-sm hover:shadow-lg border border-gray-100 transition flex flex-col overflow-hidden group">
                         <div onclick="openProductModal('${p.id}')" class="relative aspect-square bg-gray-100 overflow-hidden cursor-pointer">
-                            <img src="${p.image}" alt="${p.name}" onerror="this.src='https://placehold.co/300x300/f85606/ffffff?text=Daraz'" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                            <img src="${imgSrc(p)}" alt="${p.name}" onerror="this.onerror=null;this.src=fallbackImg(this.alt)" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
                             ${discount > 0 ? `<span class="absolute top-2 right-2 bg-daraz-orange text-white text-xs font-bold px-2 py-0.5 rounded-md shadow-xs">-${discount}%</span>` : ''}
                         </div>
                         <div class="p-3 flex-1 flex flex-col justify-between">
@@ -1139,18 +1235,24 @@
                             <div class="space-y-2">
                                 <div>
                                     <div class="flex items-baseline gap-2">
-                                        <span class="text-daraz-orange font-bold text-base sm:text-lg">${formatBDT(p.price)}</span>
-                                        ${p.originalPrice > p.price ? `<span class="text-gray-400 text-xs line-through">${formatBDT(p.originalPrice)}</span>` : ''}
+                                        ${hasPrice(p)
+                                            ? `<span class="text-daraz-orange font-bold text-base sm:text-lg">${formatBDT(p.price)}</span>`
+                                            : `<span class="text-gray-500 font-semibold text-sm">দাম জানতে যোগাযোগ করুন</span>`}
+                                        ${hasPrice(p) && p.originalPrice > p.price ? `<span class="text-gray-400 text-xs line-through">${formatBDT(p.originalPrice)}</span>` : ''}
                                     </div>
-                                    <div class="flex items-center gap-1 text-xs text-amber-400 mt-0.5">
+                                    ${p.rating > 0 ? `<div class="flex items-center gap-1 text-xs text-amber-400 mt-0.5">
                                         <i class="fa-solid fa-star"></i>
-                                        <span class="text-gray-700 font-semibold">${p.rating || 4.8}</span>
-                                        <span class="text-gray-400">(${p.reviewsCount || 24})</span>
-                                    </div>
+                                        <span class="text-gray-700 font-semibold">${p.rating}</span>
+                                        <span class="text-gray-400">(${p.reviewsCount || 0})</span>
+                                    </div>` : ''}
                                 </div>
-                                <button onclick="addToCart('${p.id}')" class="w-full py-2 bg-daraz-lightOrange hover:bg-daraz-orange text-daraz-orange hover:text-white font-semibold text-xs sm:text-sm rounded-lg transition flex items-center justify-center gap-1.5">
+                                ${hasPrice(p)
+                                    ? `<button onclick="addToCart('${p.id}')" class="w-full py-2 bg-daraz-lightOrange hover:bg-daraz-orange text-daraz-orange hover:text-white font-semibold text-xs sm:text-sm rounded-lg transition flex items-center justify-center gap-1.5">
                                     <i class="fa-solid fa-cart-plus"></i> কার্টে যোগ করুন
-                                </button>
+                                </button>`
+                                    : `<button onclick="openProductModal('${p.id}')" class="w-full py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-xs sm:text-sm rounded-lg transition flex items-center justify-center gap-1.5">
+                                    <i class="fa-solid fa-circle-info"></i> বিস্তারিত দেখুন
+                                </button>`}
                             </div>
                         </div>
                     </div>
@@ -1193,15 +1295,15 @@
             modalQty = 1;
             selectedVariant = 'স্ট্যান্ডার্ড';
 
-            const discount = Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100);
-            const variants = product.category === 'ফ্যাশন' ? ['M', 'L', 'XL', 'XXL'] : ['কালো (Black)', 'সাদা (White)', 'নীল (Blue)'];
+            const discount = discountOf(product);
+            const variants = ['স্ট্যান্ডার্ড'];
             selectedVariant = variants[0];
 
             const content = document.getElementById('product-modal-content');
             content.innerHTML = `
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="rounded-xl overflow-hidden bg-gray-100 border border-gray-200 aspect-square">
-                        <img src="${product.image}" alt="${product.name}" onerror="this.src='https://placehold.co/400x400/f85606/ffffff?text=Daraz'" class="w-full h-full object-cover">
+                        <img src="${imgSrc(product)}" alt="${product.name}" onerror="this.onerror=null;this.src=fallbackImg(this.alt)" class="w-full h-full object-cover">
                     </div>
                     <div class="flex flex-col justify-between space-y-4">
                         <div class="space-y-2.5">
@@ -1209,29 +1311,30 @@
                             <h2 class="text-xl sm:text-2xl font-bold text-gray-900 leading-snug">${product.name}</h2>
                             
                             <div class="flex items-center gap-3 text-xs sm:text-sm">
-                                <span class="text-amber-500 font-bold flex items-center gap-1">
-                                    <i class="fa-solid fa-star"></i> ${product.rating || 4.8} / 5
+                                ${product.rating > 0 ? `<span class="text-amber-500 font-bold flex items-center gap-1">
+                                    <i class="fa-solid fa-star"></i> ${product.rating} / 5
                                 </span>
                                 <span class="text-gray-300">|</span>
-                                <span class="text-gray-600">${product.reviewsCount || 35}টি রিভিউ</span>
-                                <span class="text-gray-300">|</span>
-                                <span class="text-emerald-600 font-medium">স্টক: ${product.stock}টি বাকি</span>
+                                <span class="text-gray-600">${product.reviewsCount || 0}টি রিভিউ</span>` : ''}
+                                ${hasPrice(product) ? `${product.rating > 0 ? '<span class="text-gray-300">|</span>' : ''}<span class="text-emerald-600 font-medium">স্টক: ${product.stock}টি বাকি</span>` : ''}
                             </div>
 
                             <div class="bg-gray-50 p-3 rounded-xl">
                                 <div class="flex items-baseline gap-3">
-                                    <span class="text-2xl sm:text-3xl font-bold text-daraz-orange">${formatBDT(product.price)}</span>
-                                    ${product.originalPrice > product.price ? `
+                                    ${hasPrice(product)
+                                        ? `<span class="text-2xl sm:text-3xl font-bold text-daraz-orange">${formatBDT(product.price)}</span>`
+                                        : `<span class="text-lg font-bold text-gray-600">দাম জানতে যোগাযোগ করুন</span>`}
+                                    ${hasPrice(product) && product.originalPrice > product.price ? `
                                         <span class="text-sm text-gray-400 line-through">${formatBDT(product.originalPrice)}</span>
                                         <span class="text-xs font-bold text-daraz-orange bg-orange-100 px-2 py-0.5 rounded">-${discount}% ছাড়</span>
                                     ` : ''}
                                 </div>
                             </div>
 
-                            <p class="text-sm text-gray-600 leading-relaxed">${product.description || 'উন্নত মানের অরিজিনাল পণ্য। সারা বাংলাদেশে ক্যাশ অন ডেলিভারি সুবিধা রয়েছে।'}</p>
+                            <p class="text-sm text-gray-600 leading-relaxed">${product.description || 'পার্বত্য অঞ্চলের স্থানীয় পণ্য।'}</p>
 
                             <!-- Variant Selector -->
-                            <div class="pt-1">
+                            <div class="pt-1 ${variants.length > 1 ? '' : 'hidden'}">
                                 <span class="text-xs font-bold text-gray-700 block mb-1.5">ভ্যারিয়েন্ট / সাইজ নির্বাচন করুন:</span>
                                 <div class="flex flex-wrap gap-2" id="variant-buttons">
                                     ${variants.map((v, idx) => `
@@ -1253,7 +1356,12 @@
                             </div>
                         </div>
 
-                        <div class="grid grid-cols-2 gap-3 pt-3 border-t border-gray-100">
+                        ${hasPrice(product) ? '' : `<div class="pt-3 border-t border-gray-100">
+                            <button onclick="closeProductModal(); showToast('এই পণ্যের দাম শীঘ্রই জানানো হবে। অর্ডারের জন্য যোগাযোগ করুন।', 'info');" class="w-full bg-daraz-orange hover:bg-daraz-darkOrange text-white font-bold py-3 rounded-xl text-sm transition shadow">
+                                <i class="fa-solid fa-phone mr-1"></i> দাম ও অর্ডারের জন্য যোগাযোগ করুন
+                            </button>
+                        </div>`}
+                        <div class="grid grid-cols-2 gap-3 pt-3 border-t border-gray-100 ${hasPrice(product) ? '' : 'hidden'}">
                             <button onclick="addToCart('${product.id}', modalQty, selectedVariant); closeProductModal(); toggleCartDrawer(true);" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 rounded-xl text-sm transition shadow">
                                 এখনই কিনুন
                             </button>
@@ -1297,6 +1405,10 @@
             }
             const product = allProducts.find(p => p.id === productId);
             if (!product) return;
+            if (!hasPrice(product)) {
+                showToast("এই পণ্যের দাম এখনো নির্ধারণ করা হয়নি। অনুগ্রহ করে যোগাযোগ করুন।", "info");
+                return;
+            }
 
             try {
                 const existingItem = cart.find(item => item.productId === productId && item.variant === variant);
@@ -1358,7 +1470,7 @@
             checkoutBtn.disabled = false;
             container.innerHTML = cart.map(item => `
                 <div class="bg-white p-3 rounded-xl border border-gray-200 flex gap-3 items-center shadow-2xs">
-                    <img src="${item.image}" alt="${item.name}" onerror="this.src='https://placehold.co/80x80/f85606/ffffff?text=Daraz'" class="w-16 h-16 rounded-lg object-cover bg-gray-100 shrink-0">
+                    <img src="${item.image || fallbackImg(item.name)}" alt="${item.name}" onerror="this.onerror=null;this.src=fallbackImg(this.alt)" class="w-16 h-16 rounded-lg object-cover bg-gray-100 shrink-0">
                     <div class="flex-1 min-w-0">
                         <h4 class="text-xs sm:text-sm font-semibold text-gray-800 line-clamp-1">${item.name}</h4>
                         <span class="text-[11px] text-gray-500 block">ভ্যারিয়েন্ট: ${item.variant}</span>
@@ -1559,7 +1671,7 @@
                             ${(order.items || []).map(item => `
                                 <div class="flex items-center justify-between text-xs sm:text-sm">
                                     <div class="flex items-center gap-2.5">
-                                        <img src="${item.image}" onerror="this.src='https://placehold.co/40x40'" class="w-10 h-10 rounded object-cover bg-gray-100">
+                                        <img src="${item.image || fallbackImg(item.name)}" alt="" onerror="this.onerror=null;this.src=fallbackImg('')" class="w-10 h-10 rounded object-cover bg-gray-100">
                                         <div>
                                             <p class="font-medium text-gray-800 line-clamp-1">${item.name}</p>
                                             <span class="text-gray-400 text-xs">${item.variant} × ${item.quantity}</span>
@@ -1638,9 +1750,10 @@
             const productData = {
                 name: document.getElementById('admin-prod-name').value.trim(),
                 category: document.getElementById('admin-prod-category').value,
-                price: Number(document.getElementById('admin-prod-price').value),
-                originalPrice: Number(document.getElementById('admin-prod-original').value),
-                stock: Number(document.getElementById('admin-prod-stock').value),
+                price: Number(document.getElementById('admin-prod-price').value) || 0,
+                originalPrice: Number(document.getElementById('admin-prod-original').value) || Number(document.getElementById('admin-prod-price').value) || 0,
+                priceTBD: !(Number(document.getElementById('admin-prod-price').value) > 0),
+                stock: Number(document.getElementById('admin-prod-stock').value) || 0,
                 isFlashSale: document.getElementById('admin-prod-flash').checked,
                 image: document.getElementById('admin-prod-image').value.trim(),
                 description: document.getElementById('admin-prod-desc').value.trim()
@@ -1676,11 +1789,11 @@
             document.getElementById('admin-prod-id').value = p.id;
             document.getElementById('admin-prod-name').value = p.name;
             document.getElementById('admin-prod-category').value = p.category;
-            document.getElementById('admin-prod-price').value = p.price;
-            document.getElementById('admin-prod-original').value = p.originalPrice;
+            document.getElementById('admin-prod-price').value = hasPrice(p) ? p.price : '';
+            document.getElementById('admin-prod-original').value = hasPrice(p) ? p.originalPrice : '';
             document.getElementById('admin-prod-stock').value = p.stock;
             document.getElementById('admin-prod-flash').checked = !!p.isFlashSale;
-            document.getElementById('admin-prod-image').value = p.image;
+            document.getElementById('admin-prod-image').value = p.image || '';
             document.getElementById('admin-prod-desc').value = p.description || '';
 
             document.getElementById('admin-form-title').textContent = 'পণ্য এডিট করুন';
@@ -1722,14 +1835,14 @@
             tbody.innerHTML = allProducts.map(p => `
                 <tr class="hover:bg-gray-50">
                     <td class="p-3 flex items-center gap-2.5">
-                        <img src="${p.image}" onerror="this.src='https://placehold.co/40x40'" class="w-10 h-10 rounded object-cover bg-gray-100 shrink-0">
+                        <img src="${imgSrc(p)}" alt="" onerror="this.onerror=null;this.src=fallbackImg('')" class="w-10 h-10 rounded object-cover bg-gray-100 shrink-0">
                         <div>
                             <p class="font-semibold text-gray-800 line-clamp-1 max-w-[220px]">${p.name}</p>
                             ${p.isFlashSale ? '<span class="text-[10px] bg-orange-100 text-daraz-orange px-1.5 py-0.5 rounded font-bold">Flash Sale</span>' : ''}
                         </div>
                     </td>
                     <td class="p-3 text-gray-600">${p.category}</td>
-                    <td class="p-3 font-bold text-daraz-orange">${formatBDT(p.price)}</td>
+                    <td class="p-3 font-bold text-daraz-orange">${hasPrice(p) ? formatBDT(p.price) : '<span class="text-gray-400 font-medium text-xs">দাম নেই</span>'}</td>
                     <td class="p-3 text-gray-700">${p.stock}টি</td>
                     <td class="p-3 text-right space-x-2">
                         <button onclick="editProductAdmin('${p.id}')" class="px-2.5 py-1 bg-blue-50 text-blue-600 hover:bg-blue-100 rounded text-xs font-semibold">এডিট</button>
@@ -1869,6 +1982,7 @@
         // Initialize UI & Backend
         renderCategories();
         initApp();
+        setTimeout(loadLocalCatalog, 6000);
     </script>
 </body>
 </html>
